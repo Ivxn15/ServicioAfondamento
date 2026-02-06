@@ -1,0 +1,8 @@
+C:\Users\ivanc\source\repos\ServidorFechaHoraAllClose\ServidorFechaHoraAllClose\bin\Release\ServidorFechaHoraAllClose.exe.config
+C:\Users\ivanc\source\repos\ServidorFechaHoraAllClose\ServidorFechaHoraAllClose\bin\Release\ServidorFechaHoraAllClose.exe
+C:\Users\ivanc\source\repos\ServidorFechaHoraAllClose\ServidorFechaHoraAllClose\bin\Release\ServidorFechaHoraAllClose.pdb
+C:\Users\ivanc\source\repos\ServidorFechaHoraAllClose\ServidorFechaHoraAllClose\obj\Release\ServidorFechaHoraAllClose.csproj.AssemblyReference.cache
+C:\Users\ivanc\source\repos\ServidorFechaHoraAllClose\ServidorFechaHoraAllClose\obj\Release\ServidorFechaHoraAllClose.csproj.CoreCompileInputs.cache
+C:\Users\ivanc\source\repos\ServidorFechaHoraAllClose\ServidorFechaHoraAllClose\obj\Release\ServidorFechaHoraAllClose.exe
+C:\Users\ivanc\source\repos\ServidorFechaHoraAllClose\ServidorFechaHoraAllClose\obj\Release\ServidorFechaHoraAllClose.pdb
+C:\Users\ivanc\source\repos\ServidorFechaHoraAllClose\ServidorFechaHoraAllClose\obj\Release\ServidorFechaHoraAllClose.exe.config
